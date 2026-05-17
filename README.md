@@ -43,6 +43,10 @@ Leads receives notifications via automated messages on specific channels to ensu
 ```
 <img width="1404" height="968" alt="AUX-1" src="https://github.com/user-attachments/assets/e12d9938-6385-48f4-aa10-baf4256cdb31" />
 
+
+<img width="713" height="329" alt="image" src="https://github.com/user-attachments/assets/87c472ec-c1cd-4cc5-8046-93a3c81fae99" />
+
+
 <img width="1916" height="334" alt="image" src="https://github.com/user-attachments/assets/441ba91b-02cb-4551-b43b-a02884c3b598" />
 
 ---
